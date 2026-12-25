@@ -1,0 +1,3 @@
+# Fermentify
+
+Aplikasi pencatat fermentasi
